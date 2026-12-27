@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Sholo Guti say and look like
 const BIG = { J: 'JUMP', S: '16', B: 'BEAD', W: 'WIN' }, SUB = { J: 'লাফ', S: 'ষোলো', B: 'গুটি', W: 'জয়' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'sholo', motif: 'autumn', start: 'গুটি চালো', line: 'উঠোনের মাটিতে দাগ কাটা ছক', vars: { hot: '#ff9a35', ink: '#2a1000', r: '16px', skew: '0deg', track: '-.03em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffc27a', glow: [1, 0.5, 0.15], core: [1, 0.88, 0.55] },
   key: 'sholo', tag: 'SHOLO', top: 'MOVE · JUMP · CAPTURE', piece: 'গুটি',
   showcase: [['r', 'S'], ['b', 'J'], ['r', 'B'], ['b', 'W'], ['r', 'J'], ['b', 'S'], ['r', 'W'], ['b', 'B'], ['r', 'S'], ['x', 'back']],
   toss: [['r', 'S'], ['b', 'J'], ['r', 'B'], ['b', 'W'], ['r', 'J'], ['b', 'S'], ['r', 'W'], ['b', 'B']],
